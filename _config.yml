@@ -71,7 +71,7 @@ content:
       - layout: left
         title: Programming Languages
         description: | # this will include new lines to allow paragraphs
-          PHP, JSP, Python, React, JavaScript, HTML, CSS, etc
+          PHP, JSP, Java, Python, React, JavaScript, HTML, CSS, etc
       - layout: left
         title: Frameworks & Libraries
         description: | # this will include new lines to allow paragraphs
@@ -99,7 +99,7 @@ content:
         description: | # this will include new lines to allow paragraphs
           - Spearheaded the stabilization of e-Commerce services, enhancing user experience and reducing downtime.
           - Led the redevelopment of the Monomart and Hakoyamall application, improving functionality and user engagement.
-          - Management of various domestic large corporation sites.
+          - Operation and maintenance of major enterprise web platforms (Lotte Chemical, Lotte Energy Materials and Mirae Asset Investment and Pension Center).
           - Secure the stability of the service by optimizing unnecessary codes.
       - layout: left
         title: THK company
